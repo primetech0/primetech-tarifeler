@@ -2989,33 +2989,6 @@ const tariffs = [
   ...governmentPlans,
   ...featuredDevices,
   {
-    category: "cihaz",
-    title: "Tecno Spark 50 5G",
-    subtitle: "4 GB RAM / 128 GB · Peşin fiyatına 6 taksit",
-    features: ["5G", "4 GB RAM", "128 GB", "6 taksit"],
-    note: "Cihaz fiyatı kampanya, limit ve stok durumuna göre mağazada teyit edilmelidir.",
-    keywords: "cihaz tecno spark 50 5g telefon 22000 4/128 hattın üzerine",
-    image: "tecno",
-    specs: ["4 GB RAM", "128 GB depolama"],
-    variants: [
-      ["Tecno Spark 50 5G", "22.000 TL", "Peşin fiyat"],
-      ["Aylık ortalama", "3.666,67 TL", "6 taksit"],
-      ["Ödeme tipi", "Hattın üzerine", "Limit kontrolü"]
-    ]
-  },
-  {
-    category: "cihaz",
-    title: "Note A7 Pro",
-    subtitle: "Peşin fiyatına 6 taksit",
-    features: ["6 taksit"],
-    note: "Model adı, taksit uygunluğu, limit ve stok durumu mağazada teyit edilmelidir.",
-    keywords: "cihaz note a7 pro telefon 17000",
-    variants: [
-      ["Note A7 Pro", "17.000 TL", "Peşin fiyat"],
-      ["Aylık ortalama", "2.833,33 TL", "6 taksit"]
-    ]
-  },
-  {
     category: "aksesuar",
     title: "Aksesuarlarımız",
     subtitle: "%30 indirim kodu oluşturma",
@@ -3352,8 +3325,6 @@ function detailTemplate(item) {
     ${productPromo(item, "product-promo-detail")}
     ${item.photo ? `<div class="original-photos"><img src="./${item.photo}" alt="${item.title} ürün görseli" />
       ${item.giftPhoto ? `<img src="./${item.giftPhoto}" alt="${item.gift}" />` : ""}
-      <a href="${item.photoSource}" target="_blank" rel="noopener">Ürün kaynağı</a>
-      ${item.giftSource ? `<a href="${item.giftSource}" target="_blank" rel="noopener">Hediye kaynağı</a>` : ""}
     </div>` : ""}
     ${discountBlock}
     <section class="detail-section">
